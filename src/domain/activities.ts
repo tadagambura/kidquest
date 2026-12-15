@@ -77,7 +77,7 @@ export const TAG_LABELS: Record<string, string> = {
   active: '🏃 Active',
   nature: '🌳 Nature',
   'quiet-time': '🤫 Quiet time',
-  messy: '🫧 Messy',
+  messy: '🧼 Messy',
   cooking: '🍪 Cooking',
   christmas: '🎄 Christmas',
   winter: '❄️ Winter',
