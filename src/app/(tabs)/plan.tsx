@@ -13,7 +13,7 @@ export default function Plan() {
   return (
     <Screen testID="week" banner={<AdBanner placement="plan_banner" />}>
       <H1>This week</H1>
-      <Muted>{planned ? `${planned} activities planned. 🚀` : 'Open any activity and tap "Plan it" to put it on a day.'}</Muted>
+      <Muted>{planned ? `${planned} ${planned === 1 ? 'activity' : 'activities'} planned. 🚀` : 'Open any activity and tap "Plan it" to put it on a day.'}</Muted>
       {days.map((d) => (
         <Section key={d} title={`${formatDay(d, 'long')}${d === today ? ' · today' : ''}`}>
           {(q.plan[d] ?? []).length === 0 ? <Muted>Free day.</Muted> : null}
