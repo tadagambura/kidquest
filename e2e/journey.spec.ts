@@ -48,7 +48,7 @@ test('save and plan an activity for the week', async ({ page }) => {
 test('locked activities show the paywall; impossible filters say so kindly', async ({ page }) => {
   await page.goto('/');
   await finishIntro(page);
-  const locked = page.locator('[aria-label*=", Premium."]').first();
+  const locked = page.locator('[aria-label$=". Premium"]').first();
   await locked.click();
   await expect(page.getByTestId('paywall')).toBeVisible();
   await page.getByTestId('sheet-close').click();
